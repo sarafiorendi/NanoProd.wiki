@@ -1,0 +1,1 @@
+[gDoc](https://docs.google.com/spreadsheets/d/1iEjdJCZseehqNpphokMwV5jIsiFpmQ4ey1MP4aLq-dA/edit?usp=sharing) for book-keeping of NANO production
